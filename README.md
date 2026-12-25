@@ -28,18 +28,6 @@ Developer building with **Python** as my primary language alongside **Java, Kotl
 
 ---
 
-### Selected Open-Source Contributions
-
-| Repository | Ecosystem | Pull Request | Focus |
-| :--- | :--- | :--- | :--- |
-| **[yargs/yargs](https://github.com/yargs/yargs)** | TypeScript / Node.js CLI | [#2693](https://github.com/yargs/yargs/pull/2693) | Fix programmatic `getCompletion()` hanging on command builder callbacks |
-| **[PrismarineJS/mineflayer](https://github.com/PrismarineJS/mineflayer)** | Network Protocol Client (JS) | [#4285](https://github.com/PrismarineJS/mineflayer/pull/4285) | Handle `u8` `copyMetadata` bitfield across state transitions |
-| **[PrismarineJS/mineflayer](https://github.com/PrismarineJS/mineflayer)** | Network Protocol Client (JS) | [#4286](https://github.com/PrismarineJS/mineflayer/pull/4286) | Fix version-gated client input packet selection (`1.21.3–1.21.5`) |
-| **[PrismarineJS/mineflayer](https://github.com/PrismarineJS/mineflayer)** | Network Protocol Client (JS) | [#4287](https://github.com/PrismarineJS/mineflayer/pull/4287) | Sync open container state on inventory updates & guard slot bounds |
-| **[OneAM-Labs/dam](https://github.com/OneAM-Labs/dam)** | Rust CLI / VCS | [#58](https://github.com/OneAM-Labs/dam/pull/58) · [#59](https://github.com/OneAM-Labs/dam/pull/59) · [#61](https://github.com/OneAM-Labs/dam/pull/61) | Vault encryption security, empty-repo sync performance & workflow reliability |
-
----
-
 ### Focus Areas
 
 - **Python & Backend Engineering:** Automation, REST APIs, CLI utilities, data workflows, and developer tooling.
