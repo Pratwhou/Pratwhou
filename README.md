@@ -17,11 +17,11 @@ Developer building with **Python** as my primary language alongside **Java, Kotl
 | Project | Stack | License | Highlights |
 | :--- | :--- | :--- | :--- |
 | **[ClauseRadar](https://github.com/Pratwhou/clauseradar)** · [Live App](https://pratwhou.github.io/clauseradar/) | JavaScript · Offline Web | `AGPL-3.0` | Offline red-flag radar for contracts, ToS, job offers & leases, policy diff (`v1 → v2`), and pushback email builder |
-| **[FairShare](https://github.com/Pratwhou/fairshare)** · [Live App](https://pratwhou.github.io/fairshare/) | JavaScript · Offline Web | `MIT` | Zero-login group expense splitter with minimum-transfer math, 4 split modes, CSV export, and URL-hash sharing |
-| **[CleanPic](https://github.com/Pratwhou/cleanpic)** · [Live App](https://pratwhou.github.io/cleanpic/) | JavaScript · Offline Web | `MIT` | On-device photo privacy studio: binary GPS/EXIF X-Ray & stripping, drag-to-redact, and exact KB-limit compression |
-| **[envguard](https://github.com/Pratwhou/envguard)** | TypeScript (Node ≥22.6) | `MIT` | Zero-dep CLI for `.env` drift detection, typed annotations, secret leak scanning, and redacted `.env.example` syncing |
+| **[FairShare](https://github.com/Pratwhou/fairshare)** · [Live App](https://pratwhou.github.io/fairshare/) | JavaScript · Offline Web | `AGPL-3.0` | Zero-login group expense splitter with minimum-transfer math, 4 split modes, CSV export, and URL-hash sharing |
+| **[CleanPic](https://github.com/Pratwhou/cleanpic)** · [Live App](https://pratwhou.github.io/cleanpic/) | JavaScript · Offline Web | `AGPL-3.0` | On-device photo privacy studio: binary GPS/EXIF X-Ray & stripping, drag-to-redact, and exact KB-limit compression |
+| **[envguard](https://github.com/Pratwhou/envguard)** | TypeScript (Node ≥22.6) | `AGPL-3.0` | Zero-dep CLI for `.env` drift detection, typed annotations, secret leak scanning, and redacted `.env.example` syncing |
 | **[portwatch](https://github.com/Pratwhou/portwatch)** | Python ≥3.10 | `AGPL-3.0` | Cross-platform port inspector, safe stuck-server stopper, free-port finder, TCP wait, and snapshot diff CLI |
-| **[loglens](https://github.com/Pratwhou/loglens)** | Java 17+ | `MIT` | Streaming log triage CLI for NDJSON/logfmt/SLF4J, stacktrace-aware filtering, `p50`/`p95`/`p99` stats, and trace correlation |
+| **[loglens](https://github.com/Pratwhou/loglens)** | Java 17+ | `AGPL-3.0` | Streaming log triage CLI for NDJSON/logfmt/SLF4J, stacktrace-aware filtering, `p50`/`p95`/`p99` stats, and trace correlation |
 
 ---
 
