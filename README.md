@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Pratwhou — Python, Backend & Systems Developer" width="100%" />
+  <img src="./assets/banner.svg" alt="Pratik — Python, Backend & Systems Developer" width="100%" />
 </p>
 
 ### About
