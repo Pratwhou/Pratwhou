@@ -16,6 +16,8 @@ Developer building with **Python** as my primary language alongside **Java, Kotl
 
 | Project | Stack | License | Highlights |
 | :--- | :--- | :--- | :--- |
+| **[DryPipe](https://github.com/Pratwhou/drypipe)** · [Live App](https://pratwhou.github.io/drypipe/) | TypeScript (Node ≥22.6) · Offline Web | AGPL-3.0 | Before-you-run static Permission Receipt for curl \| bash, PowerShell irm \| iex, package.json hooks & docker run, with recursive Base64/UTF-16LE decoding, Unicode checks & SARIF 2.1.0 |
+| **[ScrubWave](https://github.com/Pratwhou/scrubwave)** · [Live App](https://pratwhou.github.io/scrubwave/) | JavaScript · Web Audio · Offline Web | AGPL-3.0 | Offline audio privacy workbench: binary WAV/MP3/M4A metadata X-Ray, drag-to-bleep/mute/reverse waveform redactor, local voice disguise & 0-metadata WAV export |
 | **[ClauseRadar](https://github.com/Pratwhou/clauseradar)** · [Live App](https://pratwhou.github.io/clauseradar/) | JavaScript · Offline Web | `AGPL-3.0` | Offline red-flag radar for contracts, ToS, job offers & leases, policy diff (`v1 → v2`), and pushback email builder |
 | **[FairShare](https://github.com/Pratwhou/fairshare)** · [Live App](https://pratwhou.github.io/fairshare/) | JavaScript · Offline Web | `AGPL-3.0` | Zero-login group expense splitter with minimum-transfer math, 4 split modes, CSV export, and URL-hash sharing |
 | **[CleanPic](https://github.com/Pratwhou/cleanpic)** · [Live App](https://pratwhou.github.io/cleanpic/) | JavaScript · Offline Web | `AGPL-3.0` | On-device photo privacy studio: binary GPS/EXIF X-Ray & stripping, drag-to-redact, and exact KB-limit compression |
